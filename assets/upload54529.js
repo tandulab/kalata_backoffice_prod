@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="e41cc08f-0417-5af6-b614-124a41258235")}catch(e){}}();
+import{U as e}from"./upload-service54529.js";import{L as d}from"./index54529.js";const u=d({id:"upload",state:()=>({upload:{},uploads:[],response_uploads:{},upload_id:""}),getters:{allUploads:o=>o.uploads,responseUploads:o=>o.response_uploads,getCurrentUpload:o=>o.upload},actions:{async uploadFile(o){const l=o.file;await e.uploadFile(o).then(a=>{const s={file:l,upload_url:a.upload_url};return this.upload_id=a.upload.id,this.uploadResponse(s)})},async uploadResponse(o){await e.uploadResponse(o).then(()=>this.uploadDone())},async uploadDone(){await e.uploadDone(this.upload_id).then(o=>{this.response_uploads=o})},async deleteFile(o){await e.deleteFile(o)}}});export{u};
+
+//# debugId=e41cc08f-0417-5af6-b614-124a41258235
