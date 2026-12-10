@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="6b7aab88-b7a3-5258-9df6-79836d5c211b")}catch(e){}}();
+import{J as e,M as o}from"./index96538.js";class r{static async fetchAllReveliaDashboard(s){return(await e("/admin/dashboards",s)).data}static async fetchAllDashboard(s){return(await e("/admin/dashboard",s)).data}}const h=o({id:"dashboard",state:()=>({dashboard:{},dashboards:[],response_dashboards:{}}),getters:{allDashboards:a=>a.dashboard,responseDashboards:a=>a.response_dashboards,getCurrentDashboard:a=>a.dashboard},actions:{async fetchAllReveliaDashboard(a){await r.fetchAllReveliaDashboard(a).then(s=>{this.response_dashboards=s,this.dashboard=this.response_dashboards.dashboard})},async fetchAllDashboard(a){await r.fetchAllDashboard(a).then(s=>{this.dashboard=s})}}});export{h as u};
+
+//# debugId=6b7aab88-b7a3-5258-9df6-79836d5c211b
